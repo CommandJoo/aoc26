@@ -1,5 +1,5 @@
 import * as fs from "node:fs";
-import solve from "./days/day1";
+import solve from "./days/day2";
 
 export function readFileSync(path: string) {
     return fs.readFileSync(path, 'utf8');
